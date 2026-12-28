@@ -1,0 +1,7 @@
+# smoke-workspace
+$ pnpm --dir workspace test:smoke
+EXIT=0
+EXPECTED_EXIT=0
+DURATION_MS=6713
+SMOKE PASS: 20 assertions across seed, query, hold, confirm, cancel and re-hold
+$ node tests/smoke.mjs

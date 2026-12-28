@@ -1,0 +1,18 @@
+# repro-reference
+$ pnpm --dir reference test:repro
+EXIT=0
+EXPECTED_EXIT=0
+DURATION_MS=20525
+
+[reference] suite=repro checks=8 passed=8 failed=0
+PASS [slot-adjacency] adjacency.confirmed-neighbor-allowed (2632ms)
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (61ms)
+PASS [hold-expiry] expiry.server-rejects-expired-confirm (4054ms)
+PASS [hold-concurrency] concurrency.parallel-holds-single-winner (38ms)
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (51ms)
+PASS [ui-focus] ui-focus.tab-stays-inside-modal (4381ms)
+PASS [ui-focus] ui-focus.escape-returns-to-trigger (961ms)
+PASS [ui-stale-response] ui-race.latest-room-selection-wins (1799ms)
+
+RESULT: PASS app=reference suite=repro 8/8 checks passed
+$ node ../verifier/run.mjs --root .. --app reference --suite repro

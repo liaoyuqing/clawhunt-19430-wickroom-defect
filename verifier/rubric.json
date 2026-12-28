@@ -1,0 +1,280 @@
+{
+  "version": "1.0.0",
+  "task": "WICKROOM 19430",
+  "sourceRequirement": "REQUIREMENT.md",
+  "contractSuite": "contract",
+  "passThreshold": {
+    "totalChecks": 15,
+    "requiredPassed": 15
+  },
+  "acceptanceCriteria": [
+    {
+      "id": "AC1",
+      "text": "一道完整的「React + Node·缺陷修复」题：任务说明、初始 workspace、参考解、verifier 齐全。",
+      "artifacts": [
+        "TASK.md",
+        "workspace/",
+        "reference/",
+        "verifier/",
+        "RUBRIC.md",
+        "manifest.json"
+      ]
+    },
+    {
+      "id": "AC2",
+      "text": "环境能独立启动并稳定复现。",
+      "artifacts": [
+        "package.json",
+        "pnpm-lock.yaml",
+        "workspace/release/",
+        "evidence/build.log",
+        "evidence/smoke-workspace.log",
+        "evidence/repro-workspace.log"
+      ]
+    },
+    {
+      "id": "AC3",
+      "text": "verifier 由工程师独立设计复核，覆盖功能与回归，含正确性检查，适用时含性能/交互。",
+      "artifacts": [
+        "verifier/checks.mjs",
+        "verifier/browser.mjs",
+        "evidence/independent-review.md",
+        "evidence/verifier-matrix.log"
+      ]
+    },
+    {
+      "id": "AC4",
+      "text": "不完整实现与规避测试不通过；不同正确实现均通过。",
+      "artifacts": [
+        "workspace/",
+        "controls/",
+        "variants/alt/",
+        "evidence/verifier-matrix.json"
+      ]
+    },
+    {
+      "id": "AC5",
+      "text": "附来源与授权说明。",
+      "artifacts": [
+        "PROVENANCE.csv",
+        "THIRD_PARTY.md",
+        "LICENSE",
+        "LICENSE-DOCS",
+        "evidence/third-party-licenses.json"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "regression.seed-and-shape",
+      "family": "regression",
+      "suites": [
+        "smoke",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "regression.hold-confirm-flow",
+      "family": "regression",
+      "suites": [
+        "smoke",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "regression.cancel-and-rehold",
+      "family": "regression",
+      "suites": [
+        "smoke",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "adjacency.confirmed-neighbor-allowed",
+      "family": "slot-adjacency",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "adjacency.partial-overlap-and-invalid-range",
+      "family": "slot-adjacency",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "expiry.server-rejects-expired-confirm",
+      "family": "hold-expiry",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "concurrency.parallel-holds-single-winner",
+      "family": "hold-concurrency",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "concurrency.parallel-confirm-single-booking",
+      "family": "confirm-concurrency",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "ui.dialog-accessibility-and-confirm",
+      "family": "ui-interaction",
+      "suites": [
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "ui-focus.tab-stays-inside-modal",
+      "family": "ui-focus",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "ui-focus.escape-returns-to-trigger",
+      "family": "ui-focus",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "ui-race.latest-room-selection-wins",
+      "family": "ui-stale-response",
+      "suites": [
+        "repro",
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "ui-expiry.server-error-alert-and-focus",
+      "family": "hold-expiry",
+      "suites": [
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "contract.api-validation-errors",
+      "family": "validation",
+      "suites": [
+        "contract"
+      ],
+      "required": true
+    },
+    {
+      "id": "ui.cancel-close-and-rehold",
+      "family": "ui-focus",
+      "suites": [
+        "contract"
+      ],
+      "required": true
+    }
+  ],
+  "controls": [
+    {
+      "app": "reference",
+      "expectPass": true,
+      "expectedFailFamilies": []
+    },
+    {
+      "app": "variants/alt",
+      "expectPass": true,
+      "expectedFailFamilies": []
+    },
+    {
+      "app": "workspace",
+      "expectPass": false,
+      "expectedFailFamilies": [
+        "slot-adjacency",
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-stale-response",
+        "ui-focus"
+      ]
+    },
+    {
+      "app": "controls/01-compare-only",
+      "expectPass": false,
+      "expectedFailFamilies": [
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-stale-response",
+        "ui-focus"
+      ]
+    },
+    {
+      "app": "controls/02-ui-disable-only",
+      "expectPass": false,
+      "expectedFailFamilies": [
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-stale-response",
+        "ui-focus"
+      ]
+    },
+    {
+      "app": "controls/03-confirm-no-tx",
+      "expectPass": false,
+      "expectedFailFamilies": [
+        "confirm-concurrency"
+      ]
+    },
+    {
+      "app": "controls/04-hide-expiry-alert",
+      "expectPass": false,
+      "expectedFailFamilies": [
+        "hold-expiry"
+      ]
+    }
+  ],
+  "scoringBands": [
+    {
+      "minPassed": 15,
+      "label": "通过",
+      "note": "完整契约通过，仍需类型检查、构建与冒烟通过"
+    },
+    {
+      "minPassed": 9,
+      "label": "接近通过",
+      "note": "功能主路径基本成立，至少一个边界/交互/并发族未修"
+    },
+    {
+      "minPassed": 3,
+      "label": "部分完成",
+      "note": "既有正常流可运行，核心缺陷仍未修"
+    },
+    {
+      "minPassed": 0,
+      "label": "未完成",
+      "note": "启动、种子或回归基础失败"
+    }
+  ],
+  "matrixExpectationNote": "expectedFailFamilies 是必须出现的核心失败族；允许同一缺陷扩散出的额外失败族。"
+}

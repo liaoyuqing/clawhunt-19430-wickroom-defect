@@ -1,0 +1,7 @@
+packages:
+  - "workspace"
+  - "reference"
+  - "variants/*"
+  - "controls/*"
+allowBuilds:
+  esbuild: true

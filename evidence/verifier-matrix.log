@@ -1,0 +1,134 @@
+# matrix
+$ node verifier/run.mjs --root . --matrix --json-out evidence/verifier-matrix.json
+EXIT=0
+EXPECTED_EXIT=0
+DURATION_MS=147218
+
+[reference] suite=contract checks=15 passed=15 failed=0
+PASS [regression] regression.seed-and-shape (5916ms)
+PASS [regression] regression.hold-confirm-flow (736ms)
+PASS [regression] regression.cancel-and-rehold (40ms)
+PASS [slot-adjacency] adjacency.confirmed-neighbor-allowed (150ms)
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (64ms)
+PASS [hold-expiry] expiry.server-rejects-expired-confirm (4361ms)
+PASS [hold-concurrency] concurrency.parallel-holds-single-winner (81ms)
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (84ms)
+PASS [validation] contract.api-validation-errors (3031ms)
+PASS [ui-interaction] ui.dialog-accessibility-and-confirm (5003ms)
+PASS [ui-focus] ui-focus.tab-stays-inside-modal (1055ms)
+PASS [ui-focus] ui-focus.escape-returns-to-trigger (1256ms)
+PASS [ui-stale-response] ui-race.latest-room-selection-wins (1616ms)
+PASS [hold-expiry] ui-expiry.server-error-alert-and-focus (2925ms)
+PASS [ui-focus] ui.cancel-close-and-rehold (930ms)
+MATRIX PASS app=reference expectedPass=true observedPass=true failedFamilies=[] missingExpected=[]
+
+[variants/alt] suite=contract checks=15 passed=15 failed=0
+PASS [regression] regression.seed-and-shape (1511ms)
+PASS [regression] regression.hold-confirm-flow (81ms)
+PASS [regression] regression.cancel-and-rehold (78ms)
+PASS [slot-adjacency] adjacency.confirmed-neighbor-allowed (313ms)
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (122ms)
+PASS [hold-expiry] expiry.server-rejects-expired-confirm (2378ms)
+PASS [hold-concurrency] concurrency.parallel-holds-single-winner (38ms)
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (17ms)
+PASS [validation] contract.api-validation-errors (1678ms)
+PASS [ui-interaction] ui.dialog-accessibility-and-confirm (3046ms)
+PASS [ui-focus] ui-focus.tab-stays-inside-modal (854ms)
+PASS [ui-focus] ui-focus.escape-returns-to-trigger (1332ms)
+PASS [ui-stale-response] ui-race.latest-room-selection-wins (1627ms)
+PASS [hold-expiry] ui-expiry.server-error-alert-and-focus (1833ms)
+PASS [ui-focus] ui.cancel-close-and-rehold (924ms)
+MATRIX PASS app=variants/alt expectedPass=true observedPass=true failedFamilies=[] missingExpected=[]
+
+[workspace] suite=contract checks=15 passed=6 failed=9
+PASS [regression] regression.seed-and-shape (1836ms)
+PASS [regression] regression.hold-confirm-flow (206ms)
+PASS [regression] regression.cancel-and-rehold (272ms)
+FAIL [slot-adjacency] adjacency.confirmed-neighbor-allowed (80ms) :: adjacent follow-on slot must be allowed, got 409 {"error":"SLOT_CONFLICT","message":"该座位在所选时段已被占用或暂留。"}
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (66ms)
+FAIL [hold-expiry] expiry.server-rejects-expired-confirm (2580ms) :: expired hold must not confirm, got 200 {"booking":{"id":"b-a63228ba-2233-4485-9c40-f9c3e1618bc3","readerId":"u-lin","seatId":"st-r1-a5","startAt":"2030-05-18T14:00:00.000Z","endAt":"2030-05-18T15:00:00.000Z","sourceHoldId":"h-1acf00fa-f14d-4465-896c-1b9f85559288","createdAt":"2026-12-28T17:14:35.964Z"}}
+FAIL [hold-concurrency] concurrency.parallel-holds-single-winner (62ms) :: exactly one concurrent hold must win, got statuses 201,201,201,201,201,201,201,201
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (53ms)
+PASS [validation] contract.api-validation-errors (2177ms)
+FAIL [ui-interaction] ui.dialog-accessibility-and-confirm (5915ms) :: Timed out waiting for focus returns to active room tab
+FAIL [ui-focus] ui-focus.tab-stays-inside-modal (982ms) :: Tab 3 escaped the modal: {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-focus] ui-focus.escape-returns-to-trigger (823ms) :: focus must return to the cell action, got {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-stale-response] ui-race.latest-room-selection-wins (1442ms) :: late response overwrote latest room: {"gridRoom":"r-dengxia","heading":"灯下自习室","selectedTab":"r-songfeng"}
+FAIL [hold-expiry] ui-expiry.server-error-alert-and-focus (1649ms) :: Expected values to be strictly equal:
+FAIL [ui-focus] ui.cancel-close-and-rehold (3746ms) :: Timed out waiting for focus returns after cancel
+MATRIX PASS app=workspace expectedPass=false observedPass=false failedFamilies=[slot-adjacency,hold-expiry,hold-concurrency,ui-interaction,ui-focus,ui-stale-response] missingExpected=[]
+
+[controls/01-compare-only] suite=contract checks=15 passed=7 failed=8
+PASS [regression] regression.seed-and-shape (1142ms)
+PASS [regression] regression.hold-confirm-flow (62ms)
+PASS [regression] regression.cancel-and-rehold (72ms)
+PASS [slot-adjacency] adjacency.confirmed-neighbor-allowed (213ms)
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (58ms)
+FAIL [hold-expiry] expiry.server-rejects-expired-confirm (2077ms) :: expired hold must not confirm, got 200 {"booking":{"id":"b-4acba3b9-8d68-4991-863b-b774bc7f94bd","readerId":"u-lin","seatId":"st-r1-a5","startAt":"2030-05-18T14:00:00.000Z","endAt":"2030-05-18T15:00:00.000Z","sourceHoldId":"h-1590020b-d402-4aff-a714-9c2b9e4b23e5","createdAt":"2026-12-28T17:14:58.978Z"}}
+FAIL [hold-concurrency] concurrency.parallel-holds-single-winner (56ms) :: exactly one concurrent hold must win, got statuses 201,201,201,201,201,201,201,201
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (40ms)
+PASS [validation] contract.api-validation-errors (1264ms)
+FAIL [ui-interaction] ui.dialog-accessibility-and-confirm (5248ms) :: Timed out waiting for focus returns to active room tab
+FAIL [ui-focus] ui-focus.tab-stays-inside-modal (848ms) :: Tab 3 escaped the modal: {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-focus] ui-focus.escape-returns-to-trigger (800ms) :: focus must return to the cell action, got {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-stale-response] ui-race.latest-room-selection-wins (1501ms) :: late response overwrote latest room: {"gridRoom":"r-dengxia","heading":"灯下自习室","selectedTab":"r-songfeng"}
+FAIL [hold-expiry] ui-expiry.server-error-alert-and-focus (1742ms) :: Expected values to be strictly equal:
+FAIL [ui-focus] ui.cancel-close-and-rehold (3801ms) :: Timed out waiting for focus returns after cancel
+MATRIX PASS app=controls/01-compare-only expectedPass=false observedPass=false failedFamilies=[hold-expiry,hold-concurrency,ui-interaction,ui-focus,ui-stale-response] missingExpected=[]
+
+[controls/02-ui-disable-only] suite=contract checks=15 passed=6 failed=9
+PASS [regression] regression.seed-and-shape (1335ms)
+PASS [regression] regression.hold-confirm-flow (74ms)
+PASS [regression] regression.cancel-and-rehold (86ms)
+FAIL [slot-adjacency] adjacency.confirmed-neighbor-allowed (43ms) :: adjacent follow-on slot must be allowed, got 409 {"error":"SLOT_CONFLICT","message":"该座位在所选时段已被占用或暂留。"}
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (80ms)
+FAIL [hold-expiry] expiry.server-rejects-expired-confirm (2241ms) :: expired hold must not confirm, got 200 {"booking":{"id":"b-7103c4a1-ca57-4381-b7e6-27ef23c16279","readerId":"u-lin","seatId":"st-r1-a5","startAt":"2030-05-18T14:00:00.000Z","endAt":"2030-05-18T15:00:00.000Z","sourceHoldId":"h-a41b1bb3-2af7-4930-96a8-ef5565951ad4","createdAt":"2026-12-28T17:15:19.984Z"}}
+FAIL [hold-concurrency] concurrency.parallel-holds-single-winner (59ms) :: exactly one concurrent hold must win, got statuses 201,201,201,201,201,201,201,201
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (52ms)
+PASS [validation] contract.api-validation-errors (1917ms)
+FAIL [ui-interaction] ui.dialog-accessibility-and-confirm (5640ms) :: Timed out waiting for focus returns to active room tab
+FAIL [ui-focus] ui-focus.tab-stays-inside-modal (637ms) :: Tab 3 escaped the modal: {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-focus] ui-focus.escape-returns-to-trigger (717ms) :: focus must return to the cell action, got {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-stale-response] ui-race.latest-room-selection-wins (1399ms) :: late response overwrote latest room: {"gridRoom":"r-dengxia","heading":"灯下自习室","selectedTab":"r-songfeng"}
+FAIL [hold-expiry] ui-expiry.server-error-alert-and-focus (1522ms) :: Could not click button {"text":"确认留座","ariaIncludes":null,"ariaStarts":null,"ariaEnds":null,"withinDialog":true,"selector":null}: {"ok":false,"reason":"button disabled","text":"确认留座"}
+FAIL [ui-focus] ui.cancel-close-and-rehold (3671ms) :: Timed out waiting for focus returns after cancel
+MATRIX PASS app=controls/02-ui-disable-only expectedPass=false observedPass=false failedFamilies=[slot-adjacency,hold-expiry,hold-concurrency,ui-interaction,ui-focus,ui-stale-response] missingExpected=[]
+
+[controls/03-confirm-no-tx] suite=contract checks=15 passed=14 failed=1
+PASS [regression] regression.seed-and-shape (930ms)
+PASS [regression] regression.hold-confirm-flow (88ms)
+PASS [regression] regression.cancel-and-rehold (27ms)
+PASS [slot-adjacency] adjacency.confirmed-neighbor-allowed (121ms)
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (46ms)
+PASS [hold-expiry] expiry.server-rejects-expired-confirm (2335ms)
+PASS [hold-concurrency] concurrency.parallel-holds-single-winner (26ms)
+FAIL [confirm-concurrency] concurrency.parallel-confirm-single-booking (52ms) :: parallel confirms must yield one 200 and one 409, got 200,200
+PASS [validation] contract.api-validation-errors (1645ms)
+PASS [ui-interaction] ui.dialog-accessibility-and-confirm (2418ms)
+PASS [ui-focus] ui-focus.tab-stays-inside-modal (1023ms)
+PASS [ui-focus] ui-focus.escape-returns-to-trigger (929ms)
+PASS [ui-stale-response] ui-race.latest-room-selection-wins (1721ms)
+PASS [hold-expiry] ui-expiry.server-error-alert-and-focus (1907ms)
+PASS [ui-focus] ui.cancel-close-and-rehold (845ms)
+MATRIX PASS app=controls/03-confirm-no-tx expectedPass=false observedPass=false failedFamilies=[confirm-concurrency] missingExpected=[]
+
+[controls/04-hide-expiry-alert] suite=contract checks=15 passed=13 failed=2
+PASS [regression] regression.seed-and-shape (1665ms)
+PASS [regression] regression.hold-confirm-flow (57ms)
+PASS [regression] regression.cancel-and-rehold (54ms)
+PASS [slot-adjacency] adjacency.confirmed-neighbor-allowed (71ms)
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (51ms)
+FAIL [hold-expiry] expiry.server-rejects-expired-confirm (2838ms) :: expired hold must not confirm, got 200 {"booking":{"id":"b-c25a4b07-fa86-4dc7-9f37-b30c821398a8","readerId":"u-lin","seatId":"st-r1-a5","startAt":"2030-05-18T14:00:00.000Z","endAt":"2030-05-18T15:00:00.000Z","sourceHoldId":"h-d54a0f30-a599-4c14-aa43-3a93c8bcfed7","createdAt":"2026-12-28T17:15:58.628Z"}}
+PASS [hold-concurrency] concurrency.parallel-holds-single-winner (27ms)
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (19ms)
+PASS [validation] contract.api-validation-errors (1414ms)
+PASS [ui-interaction] ui.dialog-accessibility-and-confirm (2186ms)
+PASS [ui-focus] ui-focus.tab-stays-inside-modal (645ms)
+PASS [ui-focus] ui-focus.escape-returns-to-trigger (712ms)
+PASS [ui-stale-response] ui-race.latest-room-selection-wins (1396ms)
+FAIL [hold-expiry] ui-expiry.server-error-alert-and-focus (1841ms) :: Expected values to be strictly equal:
+PASS [ui-focus] ui.cancel-close-and-rehold (851ms)
+MATRIX PASS app=controls/04-hide-expiry-alert expectedPass=false observedPass=false failedFamilies=[hold-expiry] missingExpected=[]
+
+MATRIX SUMMARY: PASS (7/7 entries)
+JSON evidence: evidence/verifier-matrix.json

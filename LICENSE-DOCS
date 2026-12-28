@@ -1,0 +1,18 @@
+Documentation, prose, synthetic seed data and assessment materials
+in this repository are licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, including
+AI model training, evaluation, transformation and redistribution, provided
+you give appropriate credit, link to the license, and indicate if changes
+were made.
+
+Preferred attribution: "WICKROOM benchmark (19430) — original synthetic
+materials, CC BY 4.0."
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Code files, tests, build scripts and production bundles are licensed under
+the MIT License in LICENSE. Third-party dependencies retain their own
+licenses listed in THIRD_PARTY.md and evidence/third-party-licenses.json.

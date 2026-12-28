@@ -1,0 +1,8 @@
+# environment
+$ node --version && pnpm --version && git --version
+EXIT=0
+EXPECTED_EXIT=0
+DURATION_MS=4685
+v22.22.2
+11.28.5
+git version 2.54.0.windows.1

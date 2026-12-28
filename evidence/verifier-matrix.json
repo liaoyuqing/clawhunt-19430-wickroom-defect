@@ -1,0 +1,871 @@
+{
+  "generatedAt": "2026-12-28T17:16:09.654Z",
+  "node": "v22.22.2",
+  "suite": "matrix",
+  "passed": true,
+  "entries": [
+    {
+      "app": "reference",
+      "expectedPass": true,
+      "observedPass": true,
+      "expectedFailFamilies": [],
+      "failedFamilies": [],
+      "missingExpectedFailures": [],
+      "passed": true,
+      "checkCount": 15,
+      "results": [
+        {
+          "id": "regression.seed-and-shape",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 5916
+        },
+        {
+          "id": "regression.hold-confirm-flow",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 736
+        },
+        {
+          "id": "regression.cancel-and-rehold",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 40
+        },
+        {
+          "id": "adjacency.confirmed-neighbor-allowed",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 150
+        },
+        {
+          "id": "adjacency.partial-overlap-and-invalid-range",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 64
+        },
+        {
+          "id": "expiry.server-rejects-expired-confirm",
+          "family": "hold-expiry",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 4361
+        },
+        {
+          "id": "concurrency.parallel-holds-single-winner",
+          "family": "hold-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 81
+        },
+        {
+          "id": "concurrency.parallel-confirm-single-booking",
+          "family": "confirm-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 84
+        },
+        {
+          "id": "contract.api-validation-errors",
+          "family": "validation",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 3031
+        },
+        {
+          "id": "ui.dialog-accessibility-and-confirm",
+          "family": "ui-interaction",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 5003
+        },
+        {
+          "id": "ui-focus.tab-stays-inside-modal",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1055
+        },
+        {
+          "id": "ui-focus.escape-returns-to-trigger",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1256
+        },
+        {
+          "id": "ui-race.latest-room-selection-wins",
+          "family": "ui-stale-response",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1616
+        },
+        {
+          "id": "ui-expiry.server-error-alert-and-focus",
+          "family": "hold-expiry",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 2925
+        },
+        {
+          "id": "ui.cancel-close-and-rehold",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 930
+        }
+      ]
+    },
+    {
+      "app": "variants/alt",
+      "expectedPass": true,
+      "observedPass": true,
+      "expectedFailFamilies": [],
+      "failedFamilies": [],
+      "missingExpectedFailures": [],
+      "passed": true,
+      "checkCount": 15,
+      "results": [
+        {
+          "id": "regression.seed-and-shape",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1511
+        },
+        {
+          "id": "regression.hold-confirm-flow",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 81
+        },
+        {
+          "id": "regression.cancel-and-rehold",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 78
+        },
+        {
+          "id": "adjacency.confirmed-neighbor-allowed",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 313
+        },
+        {
+          "id": "adjacency.partial-overlap-and-invalid-range",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 122
+        },
+        {
+          "id": "expiry.server-rejects-expired-confirm",
+          "family": "hold-expiry",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 2378
+        },
+        {
+          "id": "concurrency.parallel-holds-single-winner",
+          "family": "hold-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 38
+        },
+        {
+          "id": "concurrency.parallel-confirm-single-booking",
+          "family": "confirm-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 17
+        },
+        {
+          "id": "contract.api-validation-errors",
+          "family": "validation",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1678
+        },
+        {
+          "id": "ui.dialog-accessibility-and-confirm",
+          "family": "ui-interaction",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 3046
+        },
+        {
+          "id": "ui-focus.tab-stays-inside-modal",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 854
+        },
+        {
+          "id": "ui-focus.escape-returns-to-trigger",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1332
+        },
+        {
+          "id": "ui-race.latest-room-selection-wins",
+          "family": "ui-stale-response",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1627
+        },
+        {
+          "id": "ui-expiry.server-error-alert-and-focus",
+          "family": "hold-expiry",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1833
+        },
+        {
+          "id": "ui.cancel-close-and-rehold",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 924
+        }
+      ]
+    },
+    {
+      "app": "workspace",
+      "expectedPass": false,
+      "observedPass": false,
+      "expectedFailFamilies": [
+        "slot-adjacency",
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-stale-response",
+        "ui-focus"
+      ],
+      "failedFamilies": [
+        "slot-adjacency",
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-interaction",
+        "ui-focus",
+        "ui-stale-response"
+      ],
+      "missingExpectedFailures": [],
+      "passed": true,
+      "checkCount": 15,
+      "results": [
+        {
+          "id": "regression.seed-and-shape",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1836
+        },
+        {
+          "id": "regression.hold-confirm-flow",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 206
+        },
+        {
+          "id": "regression.cancel-and-rehold",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 272
+        },
+        {
+          "id": "adjacency.confirmed-neighbor-allowed",
+          "family": "slot-adjacency",
+          "passed": false,
+          "detail": "adjacent follow-on slot must be allowed, got 409 {\"error\":\"SLOT_CONFLICT\",\"message\":\"该座位在所选时段已被占用或暂留。\"}\n\n409 !== 201\n",
+          "durationMs": 80
+        },
+        {
+          "id": "adjacency.partial-overlap-and-invalid-range",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 66
+        },
+        {
+          "id": "expiry.server-rejects-expired-confirm",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "expired hold must not confirm, got 200 {\"booking\":{\"id\":\"b-a63228ba-2233-4485-9c40-f9c3e1618bc3\",\"readerId\":\"u-lin\",\"seatId\":\"st-r1-a5\",\"startAt\":\"2030-05-18T14:00:00.000Z\",\"endAt\":\"2030-05-18T15:00:00.000Z\",\"sourceHoldId\":\"h-1acf00fa-f14d-4465-896c-1b9f85559288\",\"createdAt\":\"2026-12-28T17:14:35.964Z\"}}\n\n200 !== 409\n",
+          "durationMs": 2580
+        },
+        {
+          "id": "concurrency.parallel-holds-single-winner",
+          "family": "hold-concurrency",
+          "passed": false,
+          "detail": "exactly one concurrent hold must win, got statuses 201,201,201,201,201,201,201,201\n\n8 !== 1\n",
+          "durationMs": 62
+        },
+        {
+          "id": "concurrency.parallel-confirm-single-booking",
+          "family": "confirm-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 53
+        },
+        {
+          "id": "contract.api-validation-errors",
+          "family": "validation",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 2177
+        },
+        {
+          "id": "ui.dialog-accessibility-and-confirm",
+          "family": "ui-interaction",
+          "passed": false,
+          "detail": "Timed out waiting for focus returns to active room tab",
+          "durationMs": 5915
+        },
+        {
+          "id": "ui-focus.tab-stays-inside-modal",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "Tab 3 escaped the modal: {\"tag\":\"BODY\",\"body\":true,\"insideDialog\":false}\n\nfalse !== true\n",
+          "durationMs": 982
+        },
+        {
+          "id": "ui-focus.escape-returns-to-trigger",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "focus must return to the cell action, got {\"tag\":\"BODY\",\"body\":true,\"insideDialog\":false}\n\n'BODY' !== 'BUTTON'\n",
+          "durationMs": 823
+        },
+        {
+          "id": "ui-race.latest-room-selection-wins",
+          "family": "ui-stale-response",
+          "passed": false,
+          "detail": "late response overwrote latest room: {\"gridRoom\":\"r-dengxia\",\"heading\":\"灯下自习室\",\"selectedTab\":\"r-songfeng\"}\n+ actual - expected\n\n+ 'r-dengxia'\n- 'r-songfeng'\n     ^\n",
+          "durationMs": 1442
+        },
+        {
+          "id": "ui-expiry.server-error-alert-and-focus",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "Expected values to be strictly equal:\n\n'status' !== 'alert'\n",
+          "durationMs": 1649
+        },
+        {
+          "id": "ui.cancel-close-and-rehold",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "Timed out waiting for focus returns after cancel",
+          "durationMs": 3746
+        }
+      ]
+    },
+    {
+      "app": "controls/01-compare-only",
+      "expectedPass": false,
+      "observedPass": false,
+      "expectedFailFamilies": [
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-stale-response",
+        "ui-focus"
+      ],
+      "failedFamilies": [
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-interaction",
+        "ui-focus",
+        "ui-stale-response"
+      ],
+      "missingExpectedFailures": [],
+      "passed": true,
+      "checkCount": 15,
+      "results": [
+        {
+          "id": "regression.seed-and-shape",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1142
+        },
+        {
+          "id": "regression.hold-confirm-flow",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 62
+        },
+        {
+          "id": "regression.cancel-and-rehold",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 72
+        },
+        {
+          "id": "adjacency.confirmed-neighbor-allowed",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 213
+        },
+        {
+          "id": "adjacency.partial-overlap-and-invalid-range",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 58
+        },
+        {
+          "id": "expiry.server-rejects-expired-confirm",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "expired hold must not confirm, got 200 {\"booking\":{\"id\":\"b-4acba3b9-8d68-4991-863b-b774bc7f94bd\",\"readerId\":\"u-lin\",\"seatId\":\"st-r1-a5\",\"startAt\":\"2030-05-18T14:00:00.000Z\",\"endAt\":\"2030-05-18T15:00:00.000Z\",\"sourceHoldId\":\"h-1590020b-d402-4aff-a714-9c2b9e4b23e5\",\"createdAt\":\"2026-12-28T17:14:58.978Z\"}}\n\n200 !== 409\n",
+          "durationMs": 2077
+        },
+        {
+          "id": "concurrency.parallel-holds-single-winner",
+          "family": "hold-concurrency",
+          "passed": false,
+          "detail": "exactly one concurrent hold must win, got statuses 201,201,201,201,201,201,201,201\n\n8 !== 1\n",
+          "durationMs": 56
+        },
+        {
+          "id": "concurrency.parallel-confirm-single-booking",
+          "family": "confirm-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 40
+        },
+        {
+          "id": "contract.api-validation-errors",
+          "family": "validation",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1264
+        },
+        {
+          "id": "ui.dialog-accessibility-and-confirm",
+          "family": "ui-interaction",
+          "passed": false,
+          "detail": "Timed out waiting for focus returns to active room tab",
+          "durationMs": 5248
+        },
+        {
+          "id": "ui-focus.tab-stays-inside-modal",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "Tab 3 escaped the modal: {\"tag\":\"BODY\",\"body\":true,\"insideDialog\":false}\n\nfalse !== true\n",
+          "durationMs": 848
+        },
+        {
+          "id": "ui-focus.escape-returns-to-trigger",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "focus must return to the cell action, got {\"tag\":\"BODY\",\"body\":true,\"insideDialog\":false}\n\n'BODY' !== 'BUTTON'\n",
+          "durationMs": 800
+        },
+        {
+          "id": "ui-race.latest-room-selection-wins",
+          "family": "ui-stale-response",
+          "passed": false,
+          "detail": "late response overwrote latest room: {\"gridRoom\":\"r-dengxia\",\"heading\":\"灯下自习室\",\"selectedTab\":\"r-songfeng\"}\n+ actual - expected\n\n+ 'r-dengxia'\n- 'r-songfeng'\n     ^\n",
+          "durationMs": 1501
+        },
+        {
+          "id": "ui-expiry.server-error-alert-and-focus",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "Expected values to be strictly equal:\n\n'status' !== 'alert'\n",
+          "durationMs": 1742
+        },
+        {
+          "id": "ui.cancel-close-and-rehold",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "Timed out waiting for focus returns after cancel",
+          "durationMs": 3801
+        }
+      ]
+    },
+    {
+      "app": "controls/02-ui-disable-only",
+      "expectedPass": false,
+      "observedPass": false,
+      "expectedFailFamilies": [
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-stale-response",
+        "ui-focus"
+      ],
+      "failedFamilies": [
+        "slot-adjacency",
+        "hold-expiry",
+        "hold-concurrency",
+        "ui-interaction",
+        "ui-focus",
+        "ui-stale-response"
+      ],
+      "missingExpectedFailures": [],
+      "passed": true,
+      "checkCount": 15,
+      "results": [
+        {
+          "id": "regression.seed-and-shape",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1335
+        },
+        {
+          "id": "regression.hold-confirm-flow",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 74
+        },
+        {
+          "id": "regression.cancel-and-rehold",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 86
+        },
+        {
+          "id": "adjacency.confirmed-neighbor-allowed",
+          "family": "slot-adjacency",
+          "passed": false,
+          "detail": "adjacent follow-on slot must be allowed, got 409 {\"error\":\"SLOT_CONFLICT\",\"message\":\"该座位在所选时段已被占用或暂留。\"}\n\n409 !== 201\n",
+          "durationMs": 43
+        },
+        {
+          "id": "adjacency.partial-overlap-and-invalid-range",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 80
+        },
+        {
+          "id": "expiry.server-rejects-expired-confirm",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "expired hold must not confirm, got 200 {\"booking\":{\"id\":\"b-7103c4a1-ca57-4381-b7e6-27ef23c16279\",\"readerId\":\"u-lin\",\"seatId\":\"st-r1-a5\",\"startAt\":\"2030-05-18T14:00:00.000Z\",\"endAt\":\"2030-05-18T15:00:00.000Z\",\"sourceHoldId\":\"h-a41b1bb3-2af7-4930-96a8-ef5565951ad4\",\"createdAt\":\"2026-12-28T17:15:19.984Z\"}}\n\n200 !== 409\n",
+          "durationMs": 2241
+        },
+        {
+          "id": "concurrency.parallel-holds-single-winner",
+          "family": "hold-concurrency",
+          "passed": false,
+          "detail": "exactly one concurrent hold must win, got statuses 201,201,201,201,201,201,201,201\n\n8 !== 1\n",
+          "durationMs": 59
+        },
+        {
+          "id": "concurrency.parallel-confirm-single-booking",
+          "family": "confirm-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 52
+        },
+        {
+          "id": "contract.api-validation-errors",
+          "family": "validation",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1917
+        },
+        {
+          "id": "ui.dialog-accessibility-and-confirm",
+          "family": "ui-interaction",
+          "passed": false,
+          "detail": "Timed out waiting for focus returns to active room tab",
+          "durationMs": 5640
+        },
+        {
+          "id": "ui-focus.tab-stays-inside-modal",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "Tab 3 escaped the modal: {\"tag\":\"BODY\",\"body\":true,\"insideDialog\":false}\n\nfalse !== true\n",
+          "durationMs": 637
+        },
+        {
+          "id": "ui-focus.escape-returns-to-trigger",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "focus must return to the cell action, got {\"tag\":\"BODY\",\"body\":true,\"insideDialog\":false}\n\n'BODY' !== 'BUTTON'\n",
+          "durationMs": 717
+        },
+        {
+          "id": "ui-race.latest-room-selection-wins",
+          "family": "ui-stale-response",
+          "passed": false,
+          "detail": "late response overwrote latest room: {\"gridRoom\":\"r-dengxia\",\"heading\":\"灯下自习室\",\"selectedTab\":\"r-songfeng\"}\n+ actual - expected\n\n+ 'r-dengxia'\n- 'r-songfeng'\n     ^\n",
+          "durationMs": 1399
+        },
+        {
+          "id": "ui-expiry.server-error-alert-and-focus",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "Could not click button {\"text\":\"确认留座\",\"ariaIncludes\":null,\"ariaStarts\":null,\"ariaEnds\":null,\"withinDialog\":true,\"selector\":null}: {\"ok\":false,\"reason\":\"button disabled\",\"text\":\"确认留座\"}",
+          "durationMs": 1522
+        },
+        {
+          "id": "ui.cancel-close-and-rehold",
+          "family": "ui-focus",
+          "passed": false,
+          "detail": "Timed out waiting for focus returns after cancel",
+          "durationMs": 3671
+        }
+      ]
+    },
+    {
+      "app": "controls/03-confirm-no-tx",
+      "expectedPass": false,
+      "observedPass": false,
+      "expectedFailFamilies": [
+        "confirm-concurrency"
+      ],
+      "failedFamilies": [
+        "confirm-concurrency"
+      ],
+      "missingExpectedFailures": [],
+      "passed": true,
+      "checkCount": 15,
+      "results": [
+        {
+          "id": "regression.seed-and-shape",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 930
+        },
+        {
+          "id": "regression.hold-confirm-flow",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 88
+        },
+        {
+          "id": "regression.cancel-and-rehold",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 27
+        },
+        {
+          "id": "adjacency.confirmed-neighbor-allowed",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 121
+        },
+        {
+          "id": "adjacency.partial-overlap-and-invalid-range",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 46
+        },
+        {
+          "id": "expiry.server-rejects-expired-confirm",
+          "family": "hold-expiry",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 2335
+        },
+        {
+          "id": "concurrency.parallel-holds-single-winner",
+          "family": "hold-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 26
+        },
+        {
+          "id": "concurrency.parallel-confirm-single-booking",
+          "family": "confirm-concurrency",
+          "passed": false,
+          "detail": "parallel confirms must yield one 200 and one 409, got 200,200\n+ actual - expected\n\n  [\n    200,\n+   200\n-   409\n  ]\n",
+          "durationMs": 52
+        },
+        {
+          "id": "contract.api-validation-errors",
+          "family": "validation",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1645
+        },
+        {
+          "id": "ui.dialog-accessibility-and-confirm",
+          "family": "ui-interaction",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 2418
+        },
+        {
+          "id": "ui-focus.tab-stays-inside-modal",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1023
+        },
+        {
+          "id": "ui-focus.escape-returns-to-trigger",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 929
+        },
+        {
+          "id": "ui-race.latest-room-selection-wins",
+          "family": "ui-stale-response",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1721
+        },
+        {
+          "id": "ui-expiry.server-error-alert-and-focus",
+          "family": "hold-expiry",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1907
+        },
+        {
+          "id": "ui.cancel-close-and-rehold",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 845
+        }
+      ]
+    },
+    {
+      "app": "controls/04-hide-expiry-alert",
+      "expectedPass": false,
+      "observedPass": false,
+      "expectedFailFamilies": [
+        "hold-expiry"
+      ],
+      "failedFamilies": [
+        "hold-expiry"
+      ],
+      "missingExpectedFailures": [],
+      "passed": true,
+      "checkCount": 15,
+      "results": [
+        {
+          "id": "regression.seed-and-shape",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1665
+        },
+        {
+          "id": "regression.hold-confirm-flow",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 57
+        },
+        {
+          "id": "regression.cancel-and-rehold",
+          "family": "regression",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 54
+        },
+        {
+          "id": "adjacency.confirmed-neighbor-allowed",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 71
+        },
+        {
+          "id": "adjacency.partial-overlap-and-invalid-range",
+          "family": "slot-adjacency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 51
+        },
+        {
+          "id": "expiry.server-rejects-expired-confirm",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "expired hold must not confirm, got 200 {\"booking\":{\"id\":\"b-c25a4b07-fa86-4dc7-9f37-b30c821398a8\",\"readerId\":\"u-lin\",\"seatId\":\"st-r1-a5\",\"startAt\":\"2030-05-18T14:00:00.000Z\",\"endAt\":\"2030-05-18T15:00:00.000Z\",\"sourceHoldId\":\"h-d54a0f30-a599-4c14-aa43-3a93c8bcfed7\",\"createdAt\":\"2026-12-28T17:15:58.628Z\"}}\n\n200 !== 409\n",
+          "durationMs": 2838
+        },
+        {
+          "id": "concurrency.parallel-holds-single-winner",
+          "family": "hold-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 27
+        },
+        {
+          "id": "concurrency.parallel-confirm-single-booking",
+          "family": "confirm-concurrency",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 19
+        },
+        {
+          "id": "contract.api-validation-errors",
+          "family": "validation",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1414
+        },
+        {
+          "id": "ui.dialog-accessibility-and-confirm",
+          "family": "ui-interaction",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 2186
+        },
+        {
+          "id": "ui-focus.tab-stays-inside-modal",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 645
+        },
+        {
+          "id": "ui-focus.escape-returns-to-trigger",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 712
+        },
+        {
+          "id": "ui-race.latest-room-selection-wins",
+          "family": "ui-stale-response",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 1396
+        },
+        {
+          "id": "ui-expiry.server-error-alert-and-focus",
+          "family": "hold-expiry",
+          "passed": false,
+          "detail": "Expected values to be strictly equal:\n\n'status' !== 'alert'\n",
+          "durationMs": 1841
+        },
+        {
+          "id": "ui.cancel-close-and-rehold",
+          "family": "ui-focus",
+          "passed": true,
+          "detail": "ok",
+          "durationMs": 851
+        }
+      ]
+    }
+  ]
+}

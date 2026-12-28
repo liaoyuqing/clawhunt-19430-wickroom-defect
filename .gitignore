@@ -1,0 +1,14 @@
+**/data/*.db
+**/data/*.db-shm
+**/data/*.db-wal
+**/.vite
+**/node_modules
+.DS_Store
+/REQUIREMENT.md
+/problem.json
+/session-id.txt
+/REVIEW.md
+/REVIEW-ROUND-*.md
+/BLOCKER.md
+/assets.json
+/HANDOFF.md

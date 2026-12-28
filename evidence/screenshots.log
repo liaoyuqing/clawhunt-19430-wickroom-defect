@@ -1,0 +1,9 @@
+# screenshots
+$ node verifier/screenshots.mjs .
+EXIT=0
+EXPECTED_EXIT=0
+DURATION_MS=11451
+screenshot 01-availability.png
+screenshot 02-confirm-dialog.png
+screenshot 03-expired-alert.png
+SCREENSHOTS PASS: 3 PNG files in evidence/screenshots

@@ -1,0 +1,19 @@
+# repro-workspace-expected-failure
+$ pnpm --dir workspace test:repro
+EXIT=1
+EXPECTED_EXIT=1
+DURATION_MS=27534
+
+[workspace] suite=repro checks=8 passed=2 failed=6
+FAIL [slot-adjacency] adjacency.confirmed-neighbor-allowed (2544ms) :: adjacent follow-on slot must be allowed, got 409 {"error":"SLOT_CONFLICT","message":"该座位在所选时段已被占用或暂留。"}
+PASS [slot-adjacency] adjacency.partial-overlap-and-invalid-range (122ms)
+FAIL [hold-expiry] expiry.server-rejects-expired-confirm (9011ms) :: expired hold must not confirm, got 200 {"booking":{"id":"b-8060b26d-9849-4ccf-950e-69789249e749","readerId":"u-lin","seatId":"st-r1-a5","startAt":"2030-05-18T14:00:00.000Z","endAt":"2030-05-18T15:00:00.000Z","sourceHoldId":"h-71afd545-bd93-46ce-bb61-f9a97e2ddb63","createdAt":"2026-12-28T17:13:07.821Z"}}
+FAIL [hold-concurrency] concurrency.parallel-holds-single-winner (139ms) :: exactly one concurrent hold must win, got statuses 201,201,201,201,201,201,201,201
+PASS [confirm-concurrency] concurrency.parallel-confirm-single-booking (65ms)
+FAIL [ui-focus] ui-focus.tab-stays-inside-modal (5079ms) :: Tab 3 escaped the modal: {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-focus] ui-focus.escape-returns-to-trigger (854ms) :: focus must return to the cell action, got {"tag":"BODY","body":true,"insideDialog":false}
+FAIL [ui-stale-response] ui-race.latest-room-selection-wins (2107ms) :: late response overwrote latest room: {"gridRoom":"r-dengxia","heading":"灯下自习室","selectedTab":"r-songfeng"}
+
+RESULT: FAIL app=workspace suite=repro 2/8 checks passed
+[ELIFECYCLE] Command failed with exit code 1.
+$ node ../verifier/run.mjs --root .. --app workspace --suite repro
